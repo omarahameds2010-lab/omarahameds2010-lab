@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SANAD profile hero</title>
+<style>
+  :root{
+    --ink:#061016; --ink2:#0a1a22; --paper:#f4f0e8; --muted:#9fb0b4;
+    --gold:#e8b86d; --teal:#5eead4; --line:rgba(244,240,232,.14);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;width:1600px;height:440px;overflow:hidden;background:var(--ink)}
+  body{font-family:"Segoe UI","Dubai",Tahoma,Arial,sans-serif;color:var(--paper);-webkit-font-smoothing:antialiased}
+  .hero{
+    position:relative;width:1600px;height:440px;overflow:hidden;padding:46px 70px 38px;
+    background:
+      radial-gradient(760px 380px at 88% 12%, rgba(94,234,212,.14), transparent 62%),
+      radial-gradient(680px 420px at 4% 100%, rgba(232,184,109,.13), transparent 62%),
+      linear-gradient(135deg,#07141b 0%,#061016 48%,#081a20 100%);
+    display:flex;flex-direction:column;justify-content:space-between;
+  }
+  .pattern{position:absolute;inset:0;width:100%;height:100%;opacity:.9;pointer-events:none}
+  .frame{position:absolute;inset:22px;border:1px solid rgba(244,240,232,.13);pointer-events:none}
+  .frame:before,.frame:after{content:"";position:absolute;width:72px;height:72px;border-color:rgba(232,184,109,.55);border-style:solid}
+  .frame:before{left:-1px;top:-1px;border-width:2px 0 0 2px}
+  .frame:after{right:-1px;bottom:-1px;border-width:0 2px 2px 0}
+  .top{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-start}
+  .brand{display:flex;align-items:center;gap:13px;font-size:13px;font-weight:700;letter-spacing:.22em}
+  .mark{width:34px;height:34px;border:1px solid rgba(232,184,109,.8);display:grid;place-items:center;transform:rotate(45deg);color:var(--gold);font-size:18px}
+  .mark span{transform:rotate(-45deg)}
+  .handle{text-align:right;font-size:11px;letter-spacing:.16em;color:var(--muted);line-height:1.7}
+  .handle b{color:var(--paper);font-weight:600}
+  .main{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+  .left{max-width:1120px}
+  .eyebrow{display:flex;align-items:center;gap:12px;color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;margin-bottom:14px}
+  .eyebrow:before{content:"";width:44px;height:1px;background:var(--teal);opacity:.8}
+  h1{margin:0;font-size:78px;line-height:.98;letter-spacing:-.055em;font-weight:780}
+  h1 em{font-style:normal;color:var(--gold)}
+  .sub{margin-top:14px;font-size:25px;letter-spacing:-.015em;color:rgba(244,240,232,.9);font-weight:500}
+  .sub b{color:var(--teal);font-weight:650}
+  .seal{width:210px;height:210px;flex:0 0 210px;position:relative;display:grid;place-items:center;margin-bottom:-8px}
+  .seal .ring{position:absolute;inset:0;border:1px solid rgba(232,184,109,.45);border-radius:50%}
+  .seal .ring2{position:absolute;inset:15px;border:1px dashed rgba(94,234,212,.35);border-radius:50%}
+  .seal .star{position:absolute;inset:27px;border:1px solid rgba(244,240,232,.2);transform:rotate(45deg)}
+  .seal .star:after{content:"";position:absolute;inset:20px;border:1px solid rgba(244,240,232,.16)}
+  .seal .word{position:relative;z-index:2;text-align:center}
+  .seal .ar{font-size:52px;font-weight:700;line-height:1;color:var(--gold);direction:rtl}
+  .seal .en{margin-top:8px;font-size:10px;letter-spacing:.34em;color:var(--muted);text-transform:uppercase}
+  .bottom{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+  .bottom b{color:rgba(244,240,232,.8);font-weight:600}
+  .dots{display:flex;gap:7px}
+  .dots i{width:4px;height:4px;background:var(--gold);border-radius:50%;opacity:.7}
+</style>
+</head>
+<body>
+<div class="hero">
+  <svg class="pattern" viewBox="0 0 1600 440" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <pattern id="star" width="124" height="124" patternUnits="userSpaceOnUse">
+        <path d="M62 8 L116 62 L62 116 L8 62 Z" fill="none" stroke="#e8b86d" stroke-opacity=".09"/>
+        <path d="M62 21 L103 62 L62 103 L21 62 Z" fill="none" stroke="#e8b86d" stroke-opacity=".06"/>
+        <path d="M62 8 L62 116 M8 62 L116 62" stroke="#5eead4" stroke-opacity=".035"/>
+        <circle cx="62" cy="62" r="3.2" fill="#5eead4" opacity=".13"/>
+      </pattern>
+    </defs>
+    <rect width="1600" height="440" fill="url(#star)"/>
+  </svg>
+  <div class="frame"></div>
+
+  <div class="top">
+    <div class="brand"><div class="mark"><span>س</span></div> SANAD <span style="color:var(--muted);font-weight:500">RESEARCH</span></div>
+    <div class="handle"><b>@omarahameds2010-lab</b><br>CAIRO, EGYPT · 30.0°N 31.2°E</div>
+  </div>
+
+  <div class="main">
+    <div class="left">
+      <div class="eyebrow">Arabic-first AI · RAG · EdTech</div>
+      <h1>Omar Ahmed <em>Samir</em></h1>
+      <div class="sub">I build systems that <b>show their work</b>.</div>
+    </div>
+    <div class="seal" aria-hidden="true">
+      <div class="ring"></div><div class="ring2"></div><div class="star"></div>
+      <div class="word"><div class="ar">سند</div><div class="en">Sanad</div></div>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div><b>RAG</b> · <b>EdTech</b> · <b>Multi-tenant systems</b> · <b>Evaluation</b></div>
+    <div class="dots"><i></i><i></i><i></i></div>
+    <div>Open source · Cairo</div>
+  </div>
+</div>
+</body>
+</html>
