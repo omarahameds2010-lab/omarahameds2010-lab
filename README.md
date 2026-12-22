@@ -15,6 +15,10 @@ Founder of **SANAD** · 16-year-old builder · Cairo, Egypt
 [![Instagram](https://img.shields.io/badge/Instagram-omar__73d-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/omar_73d)
 [![TikTok](https://img.shields.io/badge/TikTok-@omarahmed.a.s.e-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@omarahmed.a.s.e)
 
+![Profile views](https://komarev.com/ghpvc/?username=omarahameds2010-lab&style=for-the-badge&color=061016&label=PROFILE+VIEWS)
+![SANAD-Bench tag](https://img.shields.io/github/v/tag/omarahameds2010-lab/sanad-rag?style=for-the-badge&label=SANAD-Bench&color=e8b86d&labelColor=061016)
+![License](https://img.shields.io/github/license/omarahameds2010-lab/sanad-rag?style=for-the-badge&color=5eead4&labelColor=061016)
+
 </div>
 
 <div align="center">
@@ -37,6 +41,10 @@ and keep the result even when it embarrasses my own design.
 ```
 
 I work at the intersection of **Arabic NLP**, **retrieval-augmented generation**, and **education infrastructure**. The recurring question: *does the system actually retrieve the passage that supports the answer?*
+
+## Why Arabic-first?
+
+Arabic is not English with a different font. Root-pattern morphology, optional diacritics, RTL layout, and sentence boundaries that do not match Latin tokenization all change what a retriever can see. I build for that reality first, then measure it.
 
 ---
 
@@ -92,6 +100,18 @@ I work at the intersection of **Arabic NLP**, **retrieval-augmented generation**
 </td>
 </tr>
 </table>
+
+---
+
+## SANAD-Bench v1.0 at a glance
+
+| Retrieval arm | P@5 | R@5 | MRR@5 |
+|---|---:|---:|---:|
+| BM25 only | 0.1962 | 0.9655 | 0.8365 |
+| Hybrid RRF 1:1 (canonical) | 0.1931 | 0.9498 | 0.7799 |
+| + `BAAI/bge-reranker-base` | 0.1843 | 0.9075 | 0.7328 |
+
+319 questions · 18 ingested sources · 544 frozen chunks · one labeled chunk for most questions. The reranker lowers every metric, and that negative result stays in the paper. [Benchmark card](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/README.md) · [Paper draft](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/docs/PAPER_DRAFT.md)
 
 ---
 
@@ -208,6 +228,8 @@ I work at the intersection of **Arabic NLP**, **retrieval-augmented generation**
 ### Let's build something that can prove itself.
 
 [Portfolio](https://omarahameds2010-lab.github.io/portfolio-) · [LinkedIn](https://www.linkedin.com/in/omar-ase) · [X](https://x.com/OmarAhmedS3) · [Instagram](https://www.instagram.com/omar_73d) · [TikTok](https://www.tiktok.com/@omarahmed.a.s.e)
+
+Open to collaborations in Arabic NLP, retrieval evaluation, EdTech, and AI research.
 
 <sub>Built in Cairo · Arabic-first · Measurement over marketing</sub>
 
