@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="itemTitle itemDesc">
+  <title id="itemTitle">Anatomy of one SANAD-Bench item</title>
+  <desc id="itemDesc">Real SANAD-Bench v1 item q100 from the test split. Metadata: branch arood, question type reasoning, curated source, split test. Arabic question asks why rajaz was described as the donkey of poetry. Arabic reference answer: because it is easy to compose and widely used in didactic poems. The verbatim Arabic evidence says the same in full. The exact chunk label is arood_qawafi_v1::2 from source arood_qawafi_v1. Evidence is verbatim and the label is the chunk ID that contains it. One labeled chunk for 314 of 319 questions bounds P@5 near 0.2031. Annotations are CC BY 4.0; source documents are not redistributed.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07141b"/>
+      <stop offset="0.5" stop-color="#061016"/>
+      <stop offset="1" stop-color="#081a20"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="0.9" cy="0.05" r="0.55">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="0.05" cy="1" r="0.55">
+      <stop offset="0" stop-color="#e8b86d" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#e8b86d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="diamond" width="112" height="112" patternUnits="userSpaceOnUse">
+      <path d="M56 10 L102 56 L56 102 L10 56 Z" fill="none" stroke="#e8b86d" stroke-opacity="0.065"/>
+      <path d="M56 22 L90 56 L56 90 L22 56 Z" fill="none" stroke="#e8b86d" stroke-opacity="0.04"/>
+      <path d="M56 10 V102 M10 56 H102" stroke="#5eead4" stroke-opacity="0.022"/>
+    </pattern>
+    <style>
+      text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+      .ar { font-family: "Segoe UI", "Dubai", "Noto Sans Arabic", Tahoma, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 2.4px; fill: #5eead4; }
+      .headline { font-size: 24px; font-weight: 700; letter-spacing: -0.35px; fill: #f4f0e8; }
+      .metaRight { font-size: 11px; letter-spacing: 0.5px; fill: #8fa2a7; }
+      .panelLabel { font-size: 10px; font-weight: 700; letter-spacing: 1.7px; fill: #5eead4; }
+      .panelLabelGold { font-size: 10px; font-weight: 700; letter-spacing: 1.7px; fill: #e8b86d; }
+      .question { font-size: 26px; font-weight: 700; fill: #f4f0e8; }
+      .answer { font-size: 18px; fill: #c7d3d5; }
+      .evidence { font-size: 20px; font-weight: 600; fill: #f4f0e8; }
+      .chipLabel { font-size: 10.5px; fill: #8fa2a7; letter-spacing: 0.4px; }
+      .chipValue { font-size: 10.5px; font-weight: 700; fill: #5eead4; letter-spacing: 0.4px; }
+      .chunk { font-family: "Cascadia Mono", "Consolas", "Courier New", monospace; font-size: 14px; font-weight: 700; fill: #e8b86d; }
+      .source { font-size: 11px; fill: #8fa2a7; letter-spacing: 0.3px; }
+      .foot { font-size: 11px; fill: #8fa2a7; }
+      .footBold { font-weight: 600; fill: #c7d3d5; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#glowTeal)"/>
+  <rect width="1200" height="360" fill="url(#glowGold)"/>
+  <rect width="1200" height="360" fill="url(#diamond)" opacity="0.9"/>
+  <rect x="14" y="14" width="1172" height="332" fill="none" stroke="#f4f0e8" stroke-opacity="0.14"/>
+  <path d="M14 62 V14 H62" fill="none" stroke="#e8b86d" stroke-opacity="0.65" stroke-width="2"/>
+  <path d="M1186 298 V346 H1138" fill="none" stroke="#e8b86d" stroke-opacity="0.65" stroke-width="2"/>
+
+  <text x="42" y="50" class="eyebrow">ANATOMY OF ONE SANAD-BENCH ITEM</text>
+  <text x="42" y="80" class="headline">From a real question to an exact chunk label.</text>
+  <text x="1158" y="50" class="metaRight" text-anchor="end">SANAD-Bench v1 · item q100 · CC BY 4.0 annotations</text>
+
+  <!-- question panel -->
+  <rect x="34" y="104" width="552" height="196" rx="14" fill="#f4f0e8" fill-opacity="0.026" stroke="#f4f0e8" stroke-opacity="0.09"/>
+  <rect x="54" y="122" width="26" height="3" rx="1.5" fill="#e8b86d"/>
+  <text x="54" y="143" class="panelLabel">QUESTION · ARABIC</text>
+  <text x="564" y="184" class="ar question" direction="rtl" text-anchor="start">لماذا وصف الرجز بأنه حمار الشعر؟</text>
+  <line x1="54" y1="203" x2="566" y2="203" stroke="#f4f0e8" stroke-opacity="0.075"/>
+  <text x="54" y="224" class="panelLabel">REFERENCE ANSWER</text>
+  <text x="564" y="253" class="ar answer" direction="rtl" text-anchor="start">لسهولة النظم عليه وكثرة استعماله في المتون.</text>
+
+  <!-- chips -->
+  <rect x="54" y="268" width="94" height="23" rx="11.5" fill="#5eead4" fill-opacity="0.07" stroke="#5eead4" stroke-opacity="0.2"/>
+  <text x="65" y="283" class="chipLabel">branch <tspan class="chipValue">arood</tspan></text>
+  <rect x="156" y="268" width="118" height="23" rx="11.5" fill="#5eead4" fill-opacity="0.07" stroke="#5eead4" stroke-opacity="0.2"/>
+  <text x="167" y="283" class="chipLabel">type <tspan class="chipValue">reasoning</tspan></text>
+  <rect x="282" y="268" width="118" height="23" rx="11.5" fill="#e8b86d" fill-opacity="0.07" stroke="#e8b86d" stroke-opacity="0.24"/>
+  <text x="293" y="283" class="chipLabel">source <tspan class="chipValue" fill="#e8b86d">curated</tspan></text>
+  <rect x="408" y="268" width="82" height="23" rx="11.5" fill="#5eead4" fill-opacity="0.07" stroke="#5eead4" stroke-opacity="0.2"/>
+  <text x="419" y="283" class="chipLabel">split <tspan class="chipValue">test</tspan></text>
+
+  <!-- evidence panel -->
+  <rect x="603" y="104" width="563" height="196" rx="14" fill="#f4f0e8" fill-opacity="0.026" stroke="#f4f0e8" stroke-opacity="0.09"/>
+  <rect x="623" y="122" width="26" height="3" rx="1.5" fill="#5eead4"/>
+  <text x="623" y="143" class="panelLabel">VERBATIM EVIDENCE</text>
+  <rect x="623" y="157" width="523" height="63" rx="9" fill="#5eead4" fill-opacity="0.045" stroke="#5eead4" stroke-opacity="0.17"/>
+  <text x="1128" y="183" class="ar evidence" direction="rtl" text-anchor="start">الرجز حمار الشعر لسهولة النظم عليه</text>
+  <text x="1128" y="208" class="ar evidence" direction="rtl" text-anchor="start">وكثرة استعماله في المتون.</text>
+  <text x="623" y="245" class="panelLabelGold">EXACT CHUNK LABEL</text>
+  <text x="623" y="266" class="chunk">arood_qawafi_v1::2</text>
+  <text x="1146" y="266" class="source" text-anchor="end">source · arood_qawafi_v1</text>
+
+  <!-- footer -->
+  <text x="42" y="332" class="foot"><tspan class="footBold">Verbatim evidence, exact chunk ID.</tspan> One labeled chunk for 314/319 questions bounds P@5 near 0.2031. <tspan class="footBold">Source documents are not redistributed.</tspan></text>
+  <text x="1158" y="332" class="foot" text-anchor="end">Annotations CC BY 4.0</text>
+</svg>

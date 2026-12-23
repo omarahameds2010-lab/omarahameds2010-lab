@@ -35,7 +35,7 @@ Founder of **SANAD** · 16-year-old builder · Cairo, Egypt
 
 <div align="center">
 
-[Research](#sanad-bench-v10-at-a-glance) · [Featured work](#featured-work) · [Toolbox](#toolbox) · [GitHub pulse](#github-pulse) · [All repositories](#everything-else)
+[Featured work](#featured-work) · [Research](#sanad-bench-v10-at-a-glance) · [Toolbox](#toolbox) · [GitHub pulse](#github-pulse) · [All repositories](#everything-else)
 
 </div>
 
@@ -130,6 +130,31 @@ Arabic is not English with a different font. Root-pattern morphology, optional d
 319 questions · 18 ingested sources · 544 frozen chunks · one labeled chunk for most questions. BM25-only is the strongest arm here; the canonical hybrid beats the reranker on every metric, and the reranker raises zero-hit questions from 16 to 29. Labels are frozen — duplicate questions and metadata issues are reported, not silently patched.
 
 **Receipts:** [Benchmark card](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/README.md) · [Paper draft](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/docs/PAPER_DRAFT.md) · [Release notes v1.0.0](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/docs/RELEASE_v1.0.md) · [Changelog](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/CHANGELOG.md)
+
+**Artifacts:** [319-row JSONL](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/sanad_benchmark_v1.jsonl) · [Schema](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/schema.json) · [Validator](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/validate.py) · [Evaluator](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/evaluate.py) · [Baseline predictions](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/baseline_predictions.jsonl) · [Stats](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/stats.json)
+
+### What the paper actually found
+
+| Finding | Measured evidence |
+|---|---|
+| **BM25 is the strongest single retriever here** | R@5 **0.9655** vs 0.9498 for canonical RRF 1:1 and 0.7743 for semantic-only |
+| **The cross-encoder reranker hurts every metric** | R@5 0.9498 → **0.9075**; MRR@5 0.7799 → **0.7328**; zero-hit questions 16 → **29** |
+| **Generated sources carry most of the corpus** | 127/319 questions and 407/544 chunks (**74.8%**); generated R@5 0.9764 vs curated 0.9323 |
+| **Label limits are reported, not patched** | 318 unique question texts (`q042` and `q141` share the same text); 314/319 single-chunk labels bound P@5 near **0.2031** |
+
+**Scope:** one educational Arabic corpus (18 sources, 409,142 characters) and retrieval-only metrics. Not a general web benchmark; the classroom field study is a protocol, not collected data.
+
+### Inside the retrieval path
+
+<img src="assets/sanad_pipeline.svg" alt="SANAD retrieval pipeline: 18 Arabic documents with 409,142 characters, normalization, sentence-aware chunking at 800 chars with one-sentence overlap, BGE-M3 plus BM25 indexing, RRF with k=60 at canonical 1:1 weighting, and top-5 passages. The BGE reranker was evaluated and rejected: R@5 0.9498 to 0.9075, MRR@5 0.7799 to 0.7328, zero-hit questions 16 to 29." width="100%" />
+
+*These are the stages the benchmark scores. Generation quality is out of scope for these numbers; evaluated alternatives stay in the paper.*
+
+### Anatomy of a benchmark item
+
+<img src="assets/sanad_item.svg" alt="SANAD-Bench item q100 from the test split: Arabic question asking why rajaz was described as the donkey of poetry, its reference answer and verbatim evidence, metadata branch arood, type reasoning, curated source, split test, and exact chunk label arood_qawafi_v1::2." width="100%" />
+
+*Real item `q100` from the test split. Evidence is verbatim and the label is the exact chunk that contains it; labels stay frozen and known defects are documented.*
 
 ---
 
