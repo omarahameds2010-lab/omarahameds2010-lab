@@ -9,6 +9,8 @@
 I build retrieval systems, educational platforms, and benchmark harnesses for Arabic.  
 Founder of **SANAD** · 16-year-old builder · Cairo, Egypt
 
+<sub dir="rtl">عربي أولًا — وكل رقم وراه تجربة حقيقية.</sub>
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-omarahameds2010--lab-e8b86d?style=for-the-badge&logo=githubpages&logoColor=061016)](https://omarahameds2010-lab.github.io/portfolio-)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar%20A.%20Samir-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-ase)
 [![X](https://img.shields.io/badge/X-@OmarAhmedS3-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/OmarAhmedS3)
@@ -18,6 +20,7 @@ Founder of **SANAD** · 16-year-old builder · Cairo, Egypt
 ![Profile views](https://komarev.com/ghpvc/?username=omarahameds2010-lab&style=for-the-badge&color=061016&label=PROFILE+VIEWS)
 ![SANAD-Bench tag](https://img.shields.io/github/v/tag/omarahameds2010-lab/sanad-rag?style=for-the-badge&label=SANAD-Bench&color=e8b86d&labelColor=061016)
 ![License](https://img.shields.io/github/license/omarahameds2010-lab/sanad-rag?style=for-the-badge&color=5eead4&labelColor=061016)
+![Public repos](https://img.shields.io/badge/public%20repositories-33-9fb0b4?style=for-the-badge&labelColor=061016)
 
 </div>
 
@@ -26,7 +29,13 @@ Founder of **SANAD** · 16-year-old builder · Cairo, Egypt
 ![SANAD-Bench](https://img.shields.io/badge/SANAD--Bench-319%20questions-e8b86d?style=for-the-badge&labelColor=061016)
 ![Chunks](https://img.shields.io/badge/frozen%20corpus-544%20chunks-5eead4?style=for-the-badge&labelColor=061016)
 ![SANAD tests](https://img.shields.io/badge/SANAD%20tests-225%20passing-brightgreen?style=for-the-badge&labelColor=061016)
-![Repositories](https://img.shields.io/badge/public%20repositories-32-9fb0b4?style=for-the-badge&labelColor=061016)
+![Live deployments](https://img.shields.io/badge/live%20deployments-6-5eead4?style=for-the-badge&labelColor=061016)
+
+</div>
+
+<div align="center">
+
+[Research](#sanad-bench-v10-at-a-glance) · [Featured work](#featured-work) · [Toolbox](#toolbox) · [GitHub pulse](#github-pulse) · [All repositories](#everything-else)
 
 </div>
 
@@ -78,8 +87,8 @@ Arabic is not English with a different font. Root-pattern morphology, optional d
 <td width="50%" valign="top">
 
 <h3>🧠 <a href="https://github.com/omarahameds2010-lab/ai-code-review-assistant">AI Code Review Assistant</a></h3>
-<p>An AI-assisted code review interface: paste code, get structured findings, and read the reasoning behind each comment.</p>
-<p><code>TypeScript</code> <code>React</code> <code>LLM</code></p>
+<p>Full-stack code review app: upload ZIPs or GitHub repos, pick security/performance/quality templates, and get structured reviews through OpenAI, LM Studio, Ollama, or any OpenAI-compatible endpoint.</p>
+<p><code>TypeScript</code> <code>NestJS</code> <code>PostgreSQL</code> <code>LLM</code></p>
 
 </td>
 </tr>
@@ -101,9 +110,16 @@ Arabic is not English with a different font. Root-pattern morphology, optional d
 </tr>
 </table>
 
+<div align="center">
+  <a href="https://sanad-edtech.vercel.app"><img src="assets/sanad_edtech_live.png" alt="SANAD EdTech live landing page with an Arabic RTL interface" width="100%" /></a>
+  <sub><b>Live build:</b> SANAD EdTech — <a href="https://sanad-edtech.vercel.app">sanad-edtech.vercel.app</a></sub>
+</div>
+
 ---
 
 ## SANAD-Bench v1.0 at a glance
+
+<img src="assets/sanad_bench.svg" alt="SANAD-Bench v1.0 scorecard. BM25 only: P@5 0.1962, R@5 0.9655, MRR@5 0.8365. Hybrid RRF 1:1: P@5 0.1931, R@5 0.9498, MRR@5 0.7799. RRF 1:1 with reranker: P@5 0.1843, R@5 0.9075, MRR@5 0.7328." width="100%" />
 
 | Retrieval arm | P@5 | R@5 | MRR@5 |
 |---|---:|---:|---:|
@@ -111,13 +127,15 @@ Arabic is not English with a different font. Root-pattern morphology, optional d
 | Hybrid RRF 1:1 (canonical) | 0.1931 | 0.9498 | 0.7799 |
 | + `BAAI/bge-reranker-base` | 0.1843 | 0.9075 | 0.7328 |
 
-319 questions · 18 ingested sources · 544 frozen chunks · one labeled chunk for most questions. The reranker lowers every metric, and that negative result stays in the paper. [Benchmark card](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/README.md) · [Paper draft](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/docs/PAPER_DRAFT.md)
+319 questions · 18 ingested sources · 544 frozen chunks · one labeled chunk for most questions. BM25-only is the strongest arm here; the canonical hybrid beats the reranker on every metric, and the reranker raises zero-hit questions from 16 to 29. Labels are frozen — duplicate questions and metadata issues are reported, not silently patched.
+
+**Receipts:** [Benchmark card](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/benchmark/README.md) · [Paper draft](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/docs/PAPER_DRAFT.md) · [Release notes v1.0.0](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/docs/RELEASE_v1.0.md) · [Changelog](https://github.com/omarahameds2010-lab/sanad-rag/blob/main/CHANGELOG.md)
 
 ---
 
 ## What I'm building now
 
-- **SANAD-RAG v1.0** — an Arabic retrieval benchmark plus a paper draft that reports the uncomfortable results: BM25 beats the hybrid on this set, and the cross-encoder reranker hurts every metric.
+- **SANAD-RAG v1.0** — an Arabic retrieval benchmark, a 16-page paper draft, and a reproducibility package that reports the uncomfortable results: BM25 beats the hybrid on this set, and the cross-encoder reranker hurts every metric.
 - **SANAD EdTech** — a multi-tenant learning platform where one codebase serves many teachers, each with their own identity, courses, students, and payments.
 - **Semantic communication experiments** — testing how far a discrete bottleneck can compress structured signals before reconstruction breaks.
 - **Arabic-first interfaces** — RTL typography, evidence-first design, and dashboards that make a system's reasoning visible.
@@ -157,11 +175,19 @@ Arabic is not English with a different font. Root-pattern morphology, optional d
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=omarahameds2010-lab&show_icons=true&include_all_commits=true&count_private=false&hide_rank=true&theme=dark&bg_color=061016&title_color=e8b86d&icon_color=5eead4&text_color=f4f0e8&border_color=1f3a42" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarahameds2010-lab&layout=compact&langs_count=8&theme=dark&bg_color=061016&title_color=e8b86d&text_color=f4f0e8&border_color=1f3a42" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarahameds2010-lab&layout=compact&langs_count=8&theme=dark&bg_color=061016&title_color=e8b86d&icon_color=5eead4&text_color=f4f0e8&border_color=1f3a42" alt="Top languages" />
 
 <br />
 
 <img src="https://streak-stats.demolab.com?user=omarahameds2010-lab&theme=dark&background=061016&border=1f3a42&stroke=e8b86d&ring=5eead4&fire=e8b86d&currStreakLabel=f4f0e8&sideLabels=9fb0b4&dates=9fb0b4" alt="GitHub streak" />
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omarahameds2010-lab/omarahameds2010-lab/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omarahameds2010-lab/omarahameds2010-lab/output/snake.svg" />
+  <img alt="Contribution graph snake" src="https://raw.githubusercontent.com/omarahameds2010-lab/omarahameds2010-lab/output/snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
@@ -170,54 +196,54 @@ Arabic is not English with a different font. Root-pattern morphology, optional d
 ## Everything else
 
 <details>
-<summary><b>All 32 public repositories, grouped</b></summary>
+<summary><b>All 32 project repositories, grouped</b> (plus this profile repo)</summary>
 
 ### AI, retrieval & systems
 
 - [SANAD-RAG](https://github.com/omarahameds2010-lab/sanad-rag) — Arabic-first RAG evaluation platform and SANAD-Bench v1.
-- [Ultra-Efficient-Semantic-Communication](https://github.com/omarahameds2010-lab/Ultra-Efficient-Semantic-Communication) — VQ-VAE experiment for extreme IoT signal compression.
-- [ai-code-review-assistant](https://github.com/omarahameds2010-lab/ai-code-review-assistant) — AI-assisted code review interface.
-- [-smart-home-ecosystem](https://github.com/omarahameds2010-lab/-smart-home-ecosystem) — Python smart-home ecosystem experiment.
+- [Ultra-Efficient-Semantic-Communication](https://github.com/omarahameds2010-lab/Ultra-Efficient-Semantic-Communication) — VQ-VAE semantic-communication experiment: 4096-D signal → 2-D latent → 9-bit codebook index.
+- [ai-code-review-assistant](https://github.com/omarahameds2010-lab/ai-code-review-assistant) — Full-stack code review app with multi-provider AI reviews, ZIP/GitHub upload, and review templates.
+- [-smart-home-ecosystem](https://github.com/omarahameds2010-lab/-smart-home-ecosystem) — Smart-home security and energy project: Python services, biometric lock, dashboard, and tests.
 
 ### EdTech & Arabic learning
 
-- [sanad-edtech](https://github.com/omarahameds2010-lab/sanad-edtech) — Multi-tenant white-label learning platform.
-- [Saleh-Arabic-Platform](https://github.com/omarahameds2010-lab/Saleh-Arabic-Platform) — Arabic learning platform with gamification and analytics.
-- [Saleh--Arabic--Platform](https://github.com/omarahameds2010-lab/Saleh--Arabic--Platform) — Earlier version of the Saleh platform.
-- [dr-ahmed-website](https://github.com/omarahameds2010-lab/dr-ahmed-website) — Academic website.
-- [LinguaStory](https://github.com/omarahameds2010-lab/LinguaStory) — Language-learning story app.
+- [sanad-edtech](https://github.com/omarahameds2010-lab/sanad-edtech) — Multi-tenant white-label learning platform for Egyptian teachers. ([live](https://sanad-edtech.vercel.app))
+- [Saleh-Arabic-Platform](https://github.com/omarahameds2010-lab/Saleh-Arabic-Platform) — Arabic-learning platform with gamified progress, exams, and analytics. ([live](https://saleh-arabic-platform.vercel.app))
+- [Saleh--Arabic--Platform](https://github.com/omarahameds2010-lab/Saleh--Arabic--Platform) — Earlier build of the Saleh platform.
+- [dr-ahmed-website](https://github.com/omarahameds2010-lab/dr-ahmed-website) — Multi-page physiotherapy center website. ([live](https://dr-ahmed-website.vercel.app))
+- [LinguaStory](https://github.com/omarahameds2010-lab/LinguaStory) — Single-page React experiment for language-learning stories.
 - [python-fundamentals-series](https://github.com/omarahameds2010-lab/python-fundamentals-series) — Build-as-you-learn Python series.
 - [python-Basics](https://github.com/omarahameds2010-lab/python-Basics) — Python fundamentals.
 
 ### Interfaces & visual experiments
 
-- [portfolio-](https://github.com/omarahameds2010-lab/portfolio-) — Personal portfolio.
-- [omar-os](https://github.com/omarahameds2010-lab/omar-os) — Browser-based OS portfolio.
-- [OMAR-STUDIO](https://github.com/omarahameds2010-lab/OMAR-STUDIO) — Studio interface experiment.
+- [portfolio-](https://github.com/omarahameds2010-lab/portfolio-) — Single-page personal portfolio, no build step, deployed on GitHub Pages. ([live](https://omarahameds2010-lab.github.io/portfolio-/))
+- [omar-os](https://github.com/omarahameds2010-lab/omar-os) — Browser-based OS portfolio with draggable windows, terminal, and cyberpunk UI.
+- [OMAR-STUDIO](https://github.com/omarahameds2010-lab/OMAR-STUDIO) — Arabic landing page for Omar Studio digital products. ([live](https://omar-studio-one.vercel.app))
 - [OMAR--Portofolio-Extreme-V.3](https://github.com/omarahameds2010-lab/OMAR--Portofolio-Extreme-V.3) — Earlier extreme portfolio build.
-- [architecture-infographic](https://github.com/omarahameds2010-lab/architecture-infographic) — Architecture infographic.
-- [kemet-studio](https://github.com/omarahameds2010-lab/kemet-studio) — Studio visual experiment.
-- [MERIDIAN](https://github.com/omarahameds2010-lab/MERIDIAN) — Visual web experiment.
-- [presence-engine](https://github.com/omarahameds2010-lab/presence-engine) — Presence-focused web experiment.
-- [Cinematic-bike-race-](https://github.com/omarahameds2010-lab/Cinematic-bike-race-) — Cinematic bike-race experiment.
-- [Codewars-live](https://github.com/omarahameds2010-lab/Codewars-live) — Codewars-inspired live coding surface.
+- [architecture-infographic](https://github.com/omarahameds2010-lab/architecture-infographic) — Interactive infographic for a secure, scalable, multi-tenant architecture.
+- [kemet-studio](https://github.com/omarahameds2010-lab/kemet-studio) — Personal builder/engineer landing page.
+- [MERIDIAN](https://github.com/omarahameds2010-lab/MERIDIAN) — "Global Market Terminal" dashboard built with Chart.js.
+- [presence-engine](https://github.com/omarahameds2010-lab/presence-engine) — Personal digital-presence site with a contact form. ([live](https://presence-engine.vercel.app))
+- [Cinematic-bike-race-](https://github.com/omarahameds2010-lab/Cinematic-bike-race-) — Cinematic bike-race frontend experiment.
+- [Codewars-live](https://github.com/omarahameds2010-lab/Codewars-live) — Real-time competitive coding platform with a Node.js + Express + Socket.IO backend.
 
 ### Commerce & product demos
 
 - [OmarPizza](https://github.com/omarahameds2010-lab/OmarPizza) — Pizza website and admin dashboard.
-- [wave-store](https://github.com/omarahameds2010-lab/wave-store) — Clothing-brand store.
-- [GH-Bags](https://github.com/omarahameds2010-lab/GH-Bags) — Handmade-bags store.
-- [DOKAN---LBS](https://github.com/omarahameds2010-lab/DOKAN---LBS) — Clothing-brand storefront.
-- [DOKAN-LBS](https://github.com/omarahameds2010-lab/DOKAN-LBS) — Companion/archive repo for DOKAN.
+- [wave-store](https://github.com/omarahameds2010-lab/wave-store) — Official website and store for Wave clothing brand.
+- [GH-Bags](https://github.com/omarahameds2010-lab/GH-Bags) — Handmade bags store.
+- [DOKAN---LBS](https://github.com/omarahameds2010-lab/DOKAN---LBS) — Official website and store for a clothing brand.
+- [DOKAN-LBS](https://github.com/omarahameds2010-lab/DOKAN-LBS) — Empty companion repository for DOKAN.
 
 ### Archive & smaller builds
 
 - [omar](https://github.com/omarahameds2010-lab/omar) — Trading interface demo.
-- [instgram-stratgy](https://github.com/omarahameds2010-lab/instgram-stratgy) — Instagram strategy experiment.
-- [temperature-converte-web](https://github.com/omarahameds2010-lab/temperature-converte-web) — Temperature converter.
-- [cuddly-octo-system-Expanses-](https://github.com/omarahameds2010-lab/cuddly-octo-system-Expanses-) — Expenses app experiment.
-- [DRAEVON](https://github.com/omarahameds2010-lab/DRAEVON) — Archive project.
-- [Killing-Path](https://github.com/omarahameds2010-lab/Killing-Path) — Small experiment.
+- [instgram-stratgy](https://github.com/omarahameds2010-lab/instgram-stratgy) — Arabic Instagram growth plan (10K) for omar_73d.
+- [temperature-converte-web](https://github.com/omarahameds2010-lab/temperature-converte-web) — Temperature converter app.
+- [cuddly-octo-system-Expanses-](https://github.com/omarahameds2010-lab/cuddly-octo-system-Expanses-) — Expense-tracking interface experiment.
+- [DRAEVON](https://github.com/omarahameds2010-lab/DRAEVON) — Minimal repository (README only).
+- [Killing-Path](https://github.com/omarahameds2010-lab/Killing-Path) — Game-design analysis framework for psychological horror concepts.
 
 </details>
 
@@ -227,7 +253,7 @@ Arabic is not English with a different font. Root-pattern morphology, optional d
 
 ### Let's build something that can prove itself.
 
-[Portfolio](https://omarahameds2010-lab.github.io/portfolio-) · [LinkedIn](https://www.linkedin.com/in/omar-ase) · [X](https://x.com/OmarAhmedS3) · [Instagram](https://www.instagram.com/omar_73d) · [TikTok](https://www.tiktok.com/@omarahmed.a.s.e)
+[Portfolio](https://omarahameds2010-lab.github.io/portfolio-) · [LinkedIn](https://www.linkedin.com/in/omar-ase) · [X](https://x.com/OmarAhmedS3) · [Instagram](https://www.instagram.com/omar_73d) · [TikTok](https://www.tiktok.com/@omarahmed.a.s.e) · [Profile source](https://github.com/omarahameds2010-lab/omarahameds2010-lab)
 
 Open to collaborations in Arabic NLP, retrieval evaluation, EdTech, and AI research.
 
